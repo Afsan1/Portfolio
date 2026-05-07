@@ -3,14 +3,14 @@ import { motion } from 'framer-motion';
 import { Mail, GraduationCap, Phone, Briefcase, Award, Globe, Link, ExternalLink } from 'lucide-react';
 
 const LinkedInIcon = ({ size = 20, color = "currentColor" }) => (
-  <svg 
-    width={size} 
-    height={size} 
-    viewBox="0 0 24 24" 
-    fill="none" 
-    stroke={color} 
-    strokeWidth="2" 
-    strokeLinecap="round" 
+  <svg
+    width={size}
+    height={size}
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke={color}
+    strokeWidth="2"
+    strokeLinecap="round"
     strokeLinejoin="round"
   >
     <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
@@ -24,7 +24,7 @@ const About = () => {
     { label: 'Email', value: 'afsansid@gmail.com', icon: <Mail size={18} />, type: 'email' },
     { label: 'LinkedIn', value: 'afsan-ali-siddiqui', icon: <LinkedInIcon size={18} />, type: 'link', url: 'http://linkedin.com/in/afsan-ali-siddiqui-3b3a2122a' },
     { label: 'Degree', value: 'M.Sc. Information Technology', icon: <GraduationCap size={18} /> },
-    { label: 'CGPA', value: '8.20', icon: <Award size={18} /> },
+    { label: 'CGPA', value: '8.85', icon: <Award size={18} /> },
     { label: 'Phone', value: '+91 8623896086', icon: <Phone size={18} /> },
     { label: 'Status', value: 'Open to Roles', icon: <Briefcase size={18} /> }
   ];
@@ -44,7 +44,7 @@ const About = () => {
 
   return (
     <div style={styles.page}>
-      <motion.div 
+      <motion.div
         style={styles.card}
         initial="hidden"
         animate="visible"
@@ -98,7 +98,7 @@ const About = () => {
                 </div>
                 <p style={styles.educationLevel}>Post Graduate</p>
                 <p style={styles.universityName}>Somaiya Vidyavihar University, Mumbai</p>
-                <div style={styles.cgpaBadge}>CGPA: 8.20</div>
+                <div style={styles.cgpaBadge}>CGPA: 8.85</div>
               </div>
             </div>
 
@@ -146,10 +146,10 @@ const About = () => {
               <div style={styles.certificateIcon}><Award size={24} /></div>
               <div style={styles.certificateDetails}>
                 <h3 style={styles.certificateTitle}>AWS Cloud Practitioner Exam Prep</h3>
-                <a 
-                  href="https://coursera.org/share/01337ab05b2fa5a01666b521345fc980" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
+                <a
+                  href="https://coursera.org/share/01337ab05b2fa5a01666b521345fc980"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   style={styles.certificateLink}
                 >
                   View Certificate <ExternalLink size={16} />
@@ -161,10 +161,10 @@ const About = () => {
               <div style={styles.certificateIcon}><Award size={24} /></div>
               <div style={styles.certificateDetails}>
                 <h3 style={styles.certificateTitle}>Introduction to Front-End Development</h3>
-                <a 
-                  href="https://coursera.org/share/409738e2bbe7a5b2dbfb6778e7baebe9" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
+                <a
+                  href="https://coursera.org/share/409738e2bbe7a5b2dbfb6778e7baebe9"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   style={styles.certificateLink}
                 >
                   View Certificate <ExternalLink size={16} />
